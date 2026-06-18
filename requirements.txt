@@ -1,0 +1,8 @@
+# AI Translator — runtime
+streamlit>=1.40
+google-genai>=1.0
+python-docx>=1.1
+python-dotenv>=1.0
+
+# Tests
+pytest>=8.0
